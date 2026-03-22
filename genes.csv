@@ -1,0 +1,11 @@
+id,nombre,mutacion
+1,BRCA1,deleción
+2,TP53,inserción
+3,EGFR,punto
+4,KRAS,deleción
+5,ALK,inserción
+6,PTEN,punto
+7,PIK3CA,deleción
+8,HER2,inserción
+9,IDH1,punto
+10,APC,deleción

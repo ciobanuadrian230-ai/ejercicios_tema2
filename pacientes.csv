@@ -1,0 +1,11 @@
+id,nombre,tipo_cancer,estadio,respuesta
+1,Paciente001,mama,II,completa
+2,Paciente002,pulmón,III,parcial
+3,Paciente003,colon,I,ninguna
+4,Paciente004,mama,IV,completa
+5,Paciente005,pulmón,II,parcial
+6,Paciente006,colon,III,ninguna
+7,Paciente007,mama,I,completa
+8,Paciente008,pulmón,IV,parcial
+9,Paciente009,colon,II,ninguna
+10,Paciente010,mama,III,completa
